@@ -1,0 +1,3 @@
+predictor,n_papers,n_arxiv,n_journal,paper_compliance_mean_arxiv,paper_compliance_mean_journal,paper_compliance_median_arxiv,paper_compliance_median_journal,mannwhitney_U,mannwhitney_p,icc_paper,model,coef,se,z,pvalue,odds_ratio,or_ci_low,or_ci_high
+META,220.0,127.0,93.0,0.2926,0.3067,0.3158,0.3158,6083.5,0.701412645407176,0.0474,"item-level GEE logistic (exchangeable, robust SE, clustered by paper)",,,,,,,
+"C(channel, Treatment(reference='arxiv'))[T.journal]",,,,,,,,,,,,0.06744736376201751,0.08200755432709467,0.8224530571049284,0.4108190931673559,1.0697739492397527,0.9109343124748712,1.2563104570765484

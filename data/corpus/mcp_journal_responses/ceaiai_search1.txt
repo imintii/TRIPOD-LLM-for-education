@@ -1,0 +1,205 @@
+=== Crossref Results ===
+Title: "ChatGPT is the companion, not enemies": EFL learners' perceptions and experiences in using ChatGPT for feedback in writing
+Authors: Mark Feng Teng
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100270
+
+Title: Modelling individual participants as LLM agents in collaborative problem solving simulations
+Authors: Zheng Fang
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100593
+
+Title: Understanding the perception of design students towards ChatGPT
+Authors: Vigneshkumar Chellappa, Yan Luximon
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100281
+
+Title: Systematically visualizing ChatGPT used in higher education: Publication trend, disciplinary domains, research themes, adoption and acceptance
+Authors: Ting Ma
+Year: 2025
+DOI: 10.1016/j.caeai.2024.100336
+
+Title: Personality traits for self-regulated learning with generative artificial intelligence: The case of ChatGPT
+Authors: Xiaojing Weng, Qi Xia, Zubair Ahmad, Thomas K.F. Chiu
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100315
+
+Title: An exploratory machine learning approach to understanding determinants of future ChatGPT use in higher education
+Authors: Chaman Verma, Deepak Kumar
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100613
+
+Title: Evaluating the psychometric properties of ChatGPT-generated questions
+Authors: Shreya Bhandari, Yunting Liu, Yerin Kwak, Zachary A. Pardos
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100284
+
+Title: Fine-tuning ChatGPT for automatic scoring
+Authors: Ehsan Latif, Xiaoming Zhai
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100210
+
+Title: Exploring students' experience of ChatGPT in STEM education
+Authors: Federico Valeri, Pernilla Nilsson, Anne-Marie Cederqvist
+Year: 2025
+DOI: 10.1016/j.caeai.2024.100360
+
+Title: Improving EFL students' cultural awareness: Reframing moral dilemmatic stories with ChatGPT
+Authors: Yangsheng (Danson) Zheng, Nicola Stewart
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100223
+
+Title: Understanding of ChatGPT adoption among business school students
+Authors: Manaf Al-Okaily, Wasef Mater, Nasim Matar, Fadi Shehab Shiyyab
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100441
+
+Title: Generative AI in higher education: Seeing ChatGPT through universities' policies, resources, and guidelines
+Authors: Hui Wang, Anh Dang, Zihao Wu, Son Mac
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100326
+
+Title: Factors affecting acceptance of ChatGPT-4o by English language instructors: The extended TAM approach
+Authors: Eylem Kılıç, H. Eray Çelik
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100452
+
+Title: Evaluating the potential of ChatGPT-reformulated essays as written feedback in L2 writing
+Authors: Yingzhao Chen
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100500
+
+Title: Exploring attitudes toward ChatGPT among college students: An empirical analysis of cognitive, affective, and behavioral components using path analysis
+Authors: Benicio Gonzalo Acosta-Enriquez, Carmen Graciela Arbulú Pérez Vargas, Olger Huamaní Jordan, Marco Agustín Arbulú Ballesteros, Ana Elizabeth Paredes Morales
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100320
+
+Title: Are pre-service teachers ready to teach the Alpha generation? The impact of pre-service teachers' ChatGPT literacy levels on behavioral intentions toward ChatGPT-4.0
+Authors: Eylem Kılıç, Firas Almasri, H. Eray Çelik
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100486
+
+Title: ChatGPT in higher education learning: Acceptance and use
+Authors: Akhmad Habibi, Muhaimin Muhaimin, Bernadus Kopong Danibao, Yudha Gusti Wibowo, Sri Wahyuni, Ade Octavia
+Year: 2023
+DOI: 10.1016/j.caeai.2023.100190
+
+Title: Reinventing assessments with ChatGPT and other online tools: Opportunities for GenAI-empowered assessment practices
+Authors: Dennis Foung, Linda Lin, Julia Chen
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100250
+
+Title: How ChatGPT impacts student engagement from a systematic review and meta-analysis study
+Authors: Yuk Mui Elly Heung, Thomas K.F. Chiu
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100361
+
+Title: The cognitive impact of ChatGPT in higher education: A systematic review of critical and creative thinking outcomes
+Authors: Changyue Li, Hang Cui, Linda Serra Hagedorn
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100571
+
+Title: Is ChatGPT a good study companion? The role of AI-generated summaries and reflective prompts in learning from educational videos
+Authors: Ayşe Candan Şimşek, Gerrit Anders, Jonathan Göth, Luisa Specht, Markus Huff
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100512
+
+Title: How does students' perception of ChatGPT shape online learning engagement and performance?
+Authors: Mahboobeh Mehrvarz, Ghasem Salimi, Samaneh Abdoli, Bruce M. McLaren
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100459
+
+Title: Validating AI-generated classroom observations: Reliability, accuracy, and limits of LLM-based pedagogical judgment
+Authors: Carolina Melo, Javiera de la Maza, Matías Recabarren
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100612
+
+Title: Bridging technology and pedagogy from a global lens: Teachers' perspectives on integrating ChatGPT in English language teaching
+Authors: Mohammad H. Al-khresheh
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100218
+
+Title: LLM sentiment quantification reveals selective alignment with human course-evaluation raters
+Authors: Joyce W. Lacy, Chi Nnoka, Zachary Jock, Cathleen Morreale
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100545
+
+Title: Undergraduate students' learning outcomes with ChatGPT: A meta-analytic study
+Authors: Fangfang Mo, Jing Huang, Yao Yang, Zafer Özen, Yukiko Maeda, F. Richard Olenchak
+Year: 2026
+DOI: 10.1016/j.caeai.2025.100536
+
+Title: The role of ChatGPT readiness in shaping language teachers' language teaching innovation and meeting accountability: A bisymmetric approach
+Authors: Amir Reza Rahimi, Ana Sevilla-Pavón
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100258
+
+Title: Exploring ChatGPT literacy in language education: A global perspective and comprehensive approach
+Authors: Qing Ma, Peter Crosthwaite, Daner Sun, Di Zou
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100278
+
+Title: Teacher feedback and ChatGPT feedback on Chinese university EFL learners' English essay revision: A mixed-methods study
+Authors: Feifei Han, Zehua Wang
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100590
+
+Title: "ChatGPT seems too good to be true": College students' use and perceptions of generative AI
+Authors: Clare Baek, Tamara Tate, Mark Warschauer
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100294
+
+Title: Role of activity-based learning and ChatGPT on students' performance in education
+Authors: Tamara Al Shloul, Tehseen Mazhar, Qamar Abbas, Muhammad Iqbal, Yazeed Yasin Ghadi, Tariq Shahzad, Fatma Mallek, Habib Hamam
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100219
+
+Title: A LLM-based pedagogical framework for active, inquiry-based and adaptive learning in L2 writing
+Authors: Ruonan Wang, Yan Yin, Yongbo Cao
+Year: 2026
+DOI: 10.1016/j.caeai.2025.100535
+
+Title: Using ChatGPT for second language writing: Experiences and perceptions of EFL learners in Thailand and Vietnam
+Authors: Joel C. Meniado, Duong Thi Thu Huyen, Nopparat Panyadilokpong, Pannaphatt Lertkomolwit
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100313
+
+Title: The digital fingerprint of learner behavior: Empirical evidence for individuality in learning using deep learning
+Authors: Asaf Salman, Giora Alexandron
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100322
+
+Title: Enhancing python learning with PyTutor: Efficacy of a ChatGPT-Based intelligent tutoring system in programming education
+Authors: Albert C.M. Yang, Ji-Yang Lin, Cheng-Yan Lin, Hiroaki Ogata
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100309
+
+Title: Exploring the design of LLM-powered question generation for deaf and hard of hearing learners
+Authors: Si Chen, Shuxu Huffman, Qingxiaoyang Zhu, Haotian Su, Qi Wang, Raja Kushalnagar
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100615
+
+Title: ChatGPT effects on cognitive skills of undergraduate students: Receiving instant responses from AI-based conversational large language models (LLMs)
+Authors: Harry Barton Essel, Dimitrios Vlachopoulos, Albert Benjamin Essuman, John Opuni Amankwa
+Year: 2024
+DOI: 10.1016/j.caeai.2023.100198
+
+Title: Opening the blackbox of LLM-based automated essay scoring: Insights into feature weighting patterns and score validity
+Authors: Manru Wang, Yihan Chen, Xiaoting Huang, Yuxuan Lai
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100568
+
+Title: A systematic review of the first year of publications on ChatGPT and language education: Examining research on ChatGPT's use in language learning and teaching
+Authors: Belle Li, Victoria L. Lowell, Chaoran Wang, Xiangning Li
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100266
+
+Title: Is ChatGPT a good study companion? The role of AI-generated summaries and reflective prompts in learning from educational videos
+Authors: Ayşe Candan Şimşek, Gerrit Anders, Jonathan Göth, Luisa Specht, Markus Huff
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100512
+
+Title: Cheating in the age of generative AI: A high school survey study of cheating behaviors before and after the release of ChatGPT
+Authors: Victor R. Lee, Denise Pope, Sarah Miles, Rosalía C. Zárate
+Year: 2024
+DOI: 10.1016/j.caeai.2024.100253

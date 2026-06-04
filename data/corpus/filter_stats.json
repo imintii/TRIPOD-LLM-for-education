@@ -1,0 +1,7 @@
+{
+  "input_records": 29848,
+  "unique_arxiv_ids": 29848,
+  "in_date_window": 28544,
+  "in_date_window_and_education_keyword": 11718,
+  "filter_rate_pct": 39.26
+}

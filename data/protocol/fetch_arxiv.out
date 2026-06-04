@@ -1,0 +1,2 @@
+[graceful stop] Page request resulted in HTTP 503 (https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CY+OR+cat%3Acs.AI+OR+cat%3Acs.CL%29+AND+%28abs%3A%22education%22+OR+abs%3A%22learning%22+OR+abs%3A%22students%22+OR+abs%3A%22teaching%22%29&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=200)
+wrote 0 records (of 0 seen) to /home/cc/Dropbox/Conference&/2026/CTE_journal/Vol_13_(2026)/16_MintiiVerbovetskyiSirenko/data/corpus/arxiv_raw.jsonl

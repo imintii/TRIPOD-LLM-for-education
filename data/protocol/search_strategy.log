@@ -1,0 +1,18 @@
+
+[2026-06-02T07:13:53.173607] arXiv query: (cat:cs.CY OR cat:cs.AI OR cat:cs.CL) AND (abs:"education" OR abs:"learning" OR abs:"students" OR abs:"teaching")
+Window: 2025-01-01 -> 2026-03-15
+
+[2026-06-02T07:25:02.785619] arXiv query: (cat:cs.CY OR cat:cs.AI OR cat:cs.CL) AND (abs:"education" OR abs:"learning" OR abs:"students" OR abs:"teaching")
+Window: 2025-01-01 -> 2026-03-15, hard cap: 20000
+
+[2026-06-02T07:40:20.316515] arXiv query: (cat:cs.CY OR cat:cs.AI OR cat:cs.CL) AND (abs:"education" OR abs:"learning" OR abs:"students" OR abs:"teaching")
+Window: 2025-01-01 -> 2026-03-15, hard cap: 9000
+arxiv.HTTPError (graceful stop): Page request resulted in HTTP 503 (https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CY+OR+cat%3Acs.AI+OR+cat%3Acs.CL%29+AND+%28abs%3A%22education%22+OR+abs%3A%22learning%22+OR+abs%3A%22students%22+OR+abs%3A%22teaching%22%29&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=200)
+Records seen: 0, written (in window): 0, skipped (older than window): 0, skipped (after window): 0
+
+NOTE: arXiv API was rate-limiting this client (HTTP 503) on
+2026-06-02. The audit protocol requires the user to retry the
+fetch with a longer delay (delay_seconds=10) and a smaller page
+size (page_size=50) after a wait of at least 30 minutes. The fetch
+script handles 503 and 500 as graceful stops; the search log
+records the failure for reproducibility.

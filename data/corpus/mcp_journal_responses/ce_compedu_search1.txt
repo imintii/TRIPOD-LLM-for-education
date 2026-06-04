@@ -1,0 +1,140 @@
+=== Crossref Results ===
+Title: Learning behavior analysis and personalized recommendation system of online education platform based on machine learning
+Authors: Feng Ma
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100408
+
+Title: An exploratory machine learning approach to understanding determinants of future ChatGPT use in higher education
+Authors: Chaman Verma, Deepak Kumar
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100613
+
+Title: Predictive capability of foundational concepts tests for problem-solving using machine learning concepts: Evaluating project-based learning courses in artificial intelligence literacy education
+Authors: Siu Cheung Kong, Chunyu Hou
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100503
+
+Title: Predicting student performance: A comprehensive review of machine learning, deep learning, and explainable AI approaches
+Authors: Salma Boujmiraz, Hassane Darhmaoui, Ahmed Drissi el maliani
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100548
+
+Title: A machine learning framework for soft skills assessment: Leveraging serious games in higher education
+Authors: Agostino Marengo, Alessandro Pagano, Vito Santamato
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100469
+
+Title: Mechanisms of enhancing learning with unequal preparation: An experimental study on generative artificial intelligence use and proficiency in programming learning
+Authors: Yuan Jin, Wei He, Jun Shen, Jingyun Hu
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100467
+
+Title: Two years of innovation: A systematic review of empirical generative AI research in language learning and teaching
+Authors: Belle Li, Yaling Lily Tan, Chaoran Wang, Victoria Lowell
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100445
+
+Title: New systems of learning for distance learning institutions? A six-study review of implementing AIDA
+Authors: Bart Rienties, Tim Coughlan, John Domingue, Christothea Herodotou
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100607
+
+Title: Learning with machines: Toward a theory of epistemic co-agency
+Authors: Anita Samuel
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100573
+
+Title: Undergraduate students' learning outcomes with ChatGPT: A meta-analytic study
+Authors: Fangfang Mo, Jing Huang, Yao Yang, Zafer Özen, Yukiko Maeda, F. Richard Olenchak
+Year: 2026
+DOI: 10.1016/j.caeai.2025.100536
+
+Title: Same AI, Different Pathways: Unpacking Mechanisms of AI-Mediated Learning across Discipline-Institution Contexts
+Authors: Qinjie Shen
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100601
+
+Title: Students' engagement with generative AI in academic learning: A self-determination theory and epistemic network analysis study
+Authors: Razia Isaeva, H. Nuran Caner, Mustafa Caner, Louie Giray, Engin Karadag
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100606
+
+Title: Face value: How avatar identity shapes epistemic trust in AI-mediated learning
+Authors: Zach Anthis, Avgousta Kyriakidou-Zacharoudiou
+Year: 2026
+DOI: 10.1016/j.caeai.2026.100610
+
+Title: A real-time AI tool for hybrid learning recommendation in education: Preliminary results
+Authors: Chaman Verma
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100432
+
+Title: Deep learning-based strategies for evaluating and enhancing university teaching quality
+Authors: Ying Gao
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100362
+
+Title: Large language models in education: a systematic review of empirical applications, benefits, and challenges
+Authors: Yuhong Shi, Kun Yu, Yifei Dong, Fang Chen
+Year: 2026
+DOI: 10.1016/j.caeai.2025.100529
+
+Title: Less stress, better scores, same learning: The dissociation of performance and learning in AI-supported programming education
+Authors: Patrick Bassner, Ben Lenk-Ostendorf, Ramona Beinstingel, Tobias Wasner, Stephan Krusche
+Year: 2026
+DOI: 10.1016/j.caeai.2025.100537
+
+Title: Integrating flipped learning in AI-enhanced language learning: Mapping the effects on metacognitive awareness, writing development, and foreign language learning boredom
+Authors: Ehsan Namaziandost
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100446
+
+Title: Artificial intelligence-enabled adaptive learning platforms: A review
+Authors: Le Ying Tan, Shiyu Hu, Darren J. Yeo, Kang Hao Cheong
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100429
+
+Title: The influence of AI literacy on complex problem-solving skills through systematic thinking skills and intuition thinking skills: An empirical study in Thai gen Z accounting students
+Authors: Watcharawat Promma, Narinthon Imjai, Berto Usman, Somnuk Aujirapongpan
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100382
+
+Title: Developing generative AI literacies through self-regulated learning: A human-centered approach
+Authors: Abram D. Anders, Emily Dux Speltz
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100482
+
+Title: AI-assisted audio-learning improves academic achievement through motivation and reading engagement
+Authors: Nanda R. Jafarian, Anne-Wil Kramer
+Year: 2025
+DOI: 10.1016/j.caeai.2024.100357
+
+Title: Perceived MOOC satisfaction: A review mining approach using machine learning and fine-tuned BERTs
+Authors: Xieling Chen, Haoran Xie, Di Zou, Gary Cheng, Xiaohui Tao, Fu Lee Wang
+Year: 2025
+DOI: 10.1016/j.caeai.2025.100366
+
+Title: Fostering scientific inquiry with hybrid intelligence: A semester-long experiment on knowledge acquisition in the science classroom
+Authors: Fei Chen, Bo Xiong, Guanhua Chen
+Year: 2026
+DOI: 10.1016/j.compedu.2025.105493
+
+Title: Hierarchical analysis of in-service teachers' barriers to technology-integrated instruction: a mixed-methods approach
+Authors: Yan Dong, Ying Zhou, Peng Li
+Year: 2026
+DOI: 10.1016/j.compedu.2025.105509
+
+Title: More inspiration and attention: How Generative AI tools impact graduate students' self-regulated learning in academic writing
+Authors: Mengke Zhang, Yun Wen, Jinjin Zhu, Lijun Yin
+Year: 2026
+DOI: 10.1016/j.compedu.2025.105495
+
+Title: Embracing the challenge: Predicting self-testing in non-formal online courses using machine learning
+Authors: Yizhou Wang, Lan Li
+Year: 2026
+DOI: 10.1016/j.compedu.2025.105507
+
+Title: The roles of cognitive and metacognitive strategies in game-based virtual reality for conceptual knowledge acquisition
+Authors: Hang Liu, Wenli Chen
+Year: 2026
+DOI: 10.1016/j.compedu.2025.105512

@@ -1,0 +1,211 @@
+
+[2026-06-02T16:38:50] model=minimax-m3:cloud  records=1
+
+[2026-06-02T16:40:14] model=minimax-m3:cloud  records=1
+  [1/1] 2507.17080   40.0s  ok
+
+[2026-06-02T16:44:33] model=minimax-m3:cloud  records=150
+  [2/150] 2503.16572   27.6s  ok
+  [3/150] 2502.13132   47.5s  ok
+  [4/150] 2502.01612   44.2s  ok
+
+[2026-06-02T16:46:18] model=deepseek-v4-pro:cloud  records=150
+  [1/150] 2507.17080   32.6s  ok
+  [2/150] 2503.16572   29.1s  ok
+  [3/150] 2502.13132   48.5s  ok
+  [5/150] 2503.17391  110.0s  ok
+  [4/150] 2502.01612   36.9s  ok
+  [6/150] 2501.11870   28.6s  ok
+  [5/150] 2503.17391   25.7s  ok
+  [6/150] 2501.11870 8070.1s  ok
+  [7/150] 2402.04059 8094.6s  ok
+  [8/150] 2507.19526   27.4s  ok
+  [7/150] 2402.04059   49.6s  ok
+  [9/150] 2502.05026   35.8s  ok
+  [10/150] 2211.10630   28.5s  ok
+  [11/150] 2505.17063   93.7s  ok
+  [12/150] 2507.07147   23.6s  ok
+  [13/150] 2504.07983   77.2s  ok
+  [14/150] 2501.02765   44.7s  ok
+  [15/150] 2407.08192   60.6s  ok
+  [16/150] 2506.13201   17.4s  ok
+
+[2026-06-02T19:06:30] model=qwen3.5:397b-cloud  records=38
+  [1/38] 2507.17080  302.4s  ok
+  [17/150] 2506.21575  102.5s  ok
+  [18/150] 2502.18008   37.9s  ok
+  [19/150] 2506.03095   51.9s  ok
+  [20/150] 2507.17183   22.7s  ok
+  [21/150] 2402.01737   63.8s  ok
+  [22/150] 2501.10461   21.0s  ok
+  [2/38] 2503.16572  258.8s  ok
+  [23/150] 2501.09465   22.1s  ok
+  [24/150] 2504.13597   26.1s  ok
+  [3/38] 2502.13132  104.9s  ok
+  [25/150] 2502.03047   92.5s  FAIL (JSONDecodeError: Expecting value: line 1 column 1 (char 0))
+  [26/150] 2501.03370   25.8s  ok
+  [27/150] 2403.16591   21.2s  ok
+  [28/150] 2503.13499   67.9s  ok
+  [4/38] 2502.01612  175.6s  ok
+  [29/150] 2506.15208   74.5s  ok
+  [30/150] 2410.13498   44.5s  ok
+  [31/150] 2505.08834   25.8s  ok
+  [32/150] 2505.04642   27.1s  ok
+  [33/150] 2503.15847   22.3s  ok
+  [34/150] 2411.08832   22.1s  ok
+  [35/150] 2403.10484   18.6s  ok
+  [5/38] 2503.17391  213.7s  ok
+  [36/150] 2512.10758   27.1s  ok
+  [37/150] 2505.10034   23.4s  ok
+  [38/150] 2501.06080   27.1s  ok
+  [39/150] 2503.17985   23.1s  ok
+  [40/150] 2507.03095   44.1s  ok
+  [6/38] 2501.11870  133.1s  ok
+  [41/150] 2507.13001   17.3s  ok
+  [42/150] 2505.10677   46.8s  ok
+  [7/38] 2402.04059  129.9s  ok
+  [43/150] 2502.17510   78.7s  FAIL (JSONDecodeError: Expecting value: line 1 column 1 (char 0))
+  [44/150] 2502.08969   15.3s  ok
+  [45/150] 2512.17140   90.9s  ok
+  [46/150] 2504.17315   40.5s  ok
+  [47/150] 2502.05698   19.8s  ok
+  [48/150] 2506.19351   62.7s  ok
+  [8/38] 2507.19526  244.5s  ok
+  [49/150] 2407.18989   23.0s  ok
+  [50/150] 2506.08533   20.5s  ok
+  [51/150] 2507.12416   27.1s  ok
+  [52/150] 2502.00684   39.4s  ok
+  [53/150] 2602.03852   35.1s  ok
+  [54/150] 2505.00186   23.8s  ok
+  [55/150] 2505.00308   42.8s  ok
+  [9/38] 2502.05026  205.4s  ok
+  [56/150] 2502.16389   21.3s  ok
+  [57/150] 2407.16615   25.4s  ok
+  [58/150] 2502.06491   16.9s  ok
+  [59/150] 2501.07016   26.2s  ok
+  [60/150] 2502.08259   61.2s  ok
+  [10/38] 2211.10630  161.0s  ok
+  [61/150] 2505.01453   61.4s  ok
+  [62/150] 2402.07437   31.7s  ok
+  [63/150] 2510.25796   98.0s  FAIL (JSONDecodeError: Expecting value: line 1 column 1 (char 0))
+  [64/150] 2506.10785   22.4s  ok
+  [65/150] 2502.09931   19.1s  ok
+  [66/150] 2501.11533   24.5s  ok
+  [11/38] 2505.17063  243.7s  ok
+  [67/150] 2511.07651   97.7s  FAIL (JSONDecodeError: Expecting value: line 1 column 1 (char 0))
+  [68/150] 2501.06678   23.6s  ok
+  [69/150] 2503.22068   27.4s  ok
+  [70/150] 2507.12195   28.5s  ok
+  [12/38] 2507.07147  177.9s  ok
+  [71/150] 2504.16144   87.8s  ok
+  [72/150] 2506.16696   63.8s  ok
+  [73/150] 2501.14912   24.5s  ok
+  [74/150] 2502.12329   16.0s  ok
+  [75/150] 2504.02843   30.4s  ok
+  [76/150] 2506.23219   24.2s  ok
+  [77/150] 2503.15876   23.0s  ok
+  [13/38] 2504.07983  273.8s  ok
+  [78/150] 2506.07408   51.6s  ok
+  [79/150] 2502.01803   31.9s  ok
+  [14/38] 2501.02765  120.7s  ok
+  [80/150] 2501.07761  105.6s  ok
+  [81/150] 2507.10548   18.8s  ok
+  [82/150] 2503.16487   28.8s  ok
+  [83/150] 2510.12692   16.6s  ok
+  [84/150] 2406.09831   17.7s  ok
+  [85/150] 2507.17448   60.5s  ok
+  [86/150] 2504.04861   22.6s  ok
+  [87/150] 2506.20689   22.4s  ok
+  [15/38] 2407.08192  260.5s  ok
+  [88/150] 2506.01177   28.9s  ok
+  [89/150] 2503.19602   31.8s  ok
+  [90/150] 2508.00143   28.8s  ok
+  [91/150] 2502.16535   22.9s  ok
+  [92/150] 2402.09546   24.5s  ok
+  [93/150] 2506.16741   17.8s  ok
+  [94/150] 2502.03614   23.4s  ok
+  [95/150] 2504.03736   26.6s  ok
+  [96/150] 2504.16667   66.9s  ok
+  [97/150] 2501.10186   19.0s  ok
+  [16/38] 2506.13201  310.4s  ok
+  [98/150] 2506.15554   60.9s  ok
+  [99/150] 2412.03881   22.2s  ok
+  [100/150] 2506.02568   19.7s  ok
+  [101/150] 2507.13145   25.1s  ok
+  [102/150] 2507.21131   78.9s  ok
+  [103/150] 2505.00650   27.0s  ok
+  [17/38] 2506.21575  269.5s  ok
+  [104/150] 2503.20078  112.0s  FAIL (JSONDecodeError: Expecting value: line 1 column 1 (char 0))
+  [105/150] 2503.17486   75.0s  ok
+  [106/150] 2507.18929   22.4s  ok
+  [107/150] 2501.15963   16.9s  ok
+  [18/38] 2502.18008  165.5s  ok
+  [108/150] 2507.02479   58.7s  ok
+  [109/150] 2408.14523   41.4s  ok
+
+[2026-06-02T20:10:18] model=minimax-m3:cloud  records=150
+  [25/150] 2502.03047   22.8s  ok
+  [110/150] 2504.06296   28.2s  ok
+  [43/150] 2502.17510   32.4s  ok
+  [63/150] 2510.25796   30.2s  ok
+  [111/150] 2405.12390   42.0s  ok
+  [112/150] 2506.02083   19.5s  ok
+  [113/150] 2503.22069   38.6s  ok
+  [67/150] 2511.07651   62.7s  ok
+  [19/38] 2506.03095  230.7s  ok
+  [114/150] 2310.04306   19.2s  ok
+  [115/150] 2508.18316   25.5s  ok
+  [116/150] 2505.15810   28.8s  ok
+  [117/150] 2505.06997   50.7s  ok
+  [118/150] 2502.10567   39.5s  ok
+  [119/150] 2503.09950   16.9s  ok
+  [120/150] 2512.15298   73.1s  ok
+  [20/38] 2507.17183  247.1s  ok
+  [121/150] 2501.05368   16.5s  ok
+  [122/150] 2503.18432   18.5s  ok
+  [123/150] 2508.10252   18.4s  ok
+  [124/150] 2501.06837   24.2s  ok
+  [125/150] 2212.01232   25.8s  ok
+  [126/150] 2503.19867   85.4s  ok
+  [21/38] 2402.01737  214.4s  ok
+  [127/150] 2506.16795   78.1s  ok
+  [128/150] 2507.17056   58.2s  ok
+  [129/150] 2412.13196    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [130/150] 2505.10695    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [131/150] 2511.20130    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [132/150] 2505.00650    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [22/38] 2501.10461  148.1s  ok
+  [133/150] 2403.05168    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [134/150] 2503.06525    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [23/38] 2501.09465    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [24/38] 2504.13597    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [135/150] 2602.13033    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [136/150] 2506.19531    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [25/38] 2502.03047    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [26/38] 2501.03370    8.1s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [137/150] 2509.08862    8.1s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [27/38] 2403.16591    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [138/150] 2502.03128    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [28/38] 2503.13499    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [139/150] 2409.18289    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [29/38] 2506.15208    8.0s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [140/150] 2503.07667    8.0s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [30/38] 2410.13498    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [141/150] 2505.22370    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [142/150] 2406.01638    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [31/38] 2505.08834    8.0s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [143/150] 2410.13837    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [32/38] 2505.04642    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [33/38] 2503.15847    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [144/150] 2503.09241    8.0s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [145/150] 2506.12555    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [34/38] 2411.08832    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [146/150] 2410.03448    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [35/38] 2403.10484    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [36/38] 2512.10758    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [147/150] 2504.01459    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [148/150] 2504.08778    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [37/38] 2505.10034    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [38/38] 2501.06080    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [149/150] 2506.11015    7.8s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)
+  [150/150] 2504.07373    7.9s  FAIL (HTTPError: HTTP Error 429: Too Many Requests)

@@ -1,0 +1,343 @@
+
+[2026-06-03T08:07:43] OpenAlex fetch for 341 Elsevier records
+  10.1016/j.compedu.2025.105493: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105495: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105507: ok (2155 chars)
+  10.1016/j.compedu.2025.105512: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105515: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105504: ok (2023 chars)
+  10.1016/j.compedu.2025.105516: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105510: ok (1804 chars)
+  10.1016/j.compedu.2025.105508: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105471: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105477: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105473: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105486: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105472: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105494: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105487: ok (1598 chars)
+  10.1016/j.compedu.2025.105489: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105468: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105443: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105464: ok (2258 chars)
+  10.1016/j.compedu.2025.105451: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105465: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105467: ok (1296 chars)
+  10.1016/j.compedu.2025.105440: ok (2249 chars)
+  10.1016/j.compedu.2025.105454: ok (85 chars)
+  10.1016/j.compedu.2025.105453: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105466: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105463: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105462: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105470: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105452: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105448: empty abstract
+  10.1016/j.compedu.2025.105461: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105469: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105450: ok (1555 chars)
+  10.1016/j.compedu.2025.105410: ok (1941 chars)
+  10.1016/j.compedu.2025.105412: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105390: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105445: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105399: ok (1485 chars)
+  10.1016/j.compedu.2025.105421: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105433: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105434: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105442: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105415: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105363: ok (1852 chars)
+  10.1016/j.compedu.2025.105374: ok (2523 chars)
+  10.1016/j.compedu.2025.105283: ok (2824 chars)
+  10.1016/j.compedu.2025.105396: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105441: empty abstract
+  10.1016/j.compedu.2025.105391: ok (2169 chars)
+  10.1016/j.compedu.2025.105398: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105449: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105411: ok (1730 chars)
+  10.1016/j.compedu.2025.105422: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105376: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105397: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105416: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105444: ok (1938 chars)
+  10.1016/j.compedu.2025.105439: ok (2092 chars)
+  10.1016/j.compedu.2025.105438: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105420: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105417: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105392: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105414: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105418: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105430: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105413: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105419: ok (2258 chars)
+  10.1016/j.compedu.2025.105435: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105385: ok (2026 chars)
+  10.1016/j.compedu.2025.105375: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105394: ok (2205 chars)
+  10.1016/j.compedu.2025.105347: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105387: ok (1712 chars)
+  10.1016/j.compedu.2025.105384: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105388: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105389: ok (2347 chars)
+  10.1016/j.compedu.2025.105393: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105360: ok (1976 chars)
+  10.1016/j.compedu.2025.105357: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105345: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105324: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105362: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105342: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105308: ok (1245 chars)
+  10.1016/j.compedu.2025.105332: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105364: ok (2360 chars)
+  10.1016/j.compedu.2025.105328: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105331: ok (1761 chars)
+  10.1016/j.compedu.2025.105330: ok (1929 chars)
+  10.1016/j.compedu.2025.105314: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105329: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105322: ok (2106 chars)
+  10.1016/j.compedu.2025.105323: ok (1269 chars)
+  10.1016/j.compedu.2025.105326: ok (2213 chars)
+  10.1016/j.compedu.2025.105327: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105343: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105312: ok (2098 chars)
+  10.1016/j.compedu.2025.105313: ok (2262 chars)
+  10.1016/j.compedu.2025.105310: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105282: ok (2255 chars)
+  10.1016/j.compedu.2025.105262: ok (1751 chars)
+  10.1016/j.compedu.2025.105295: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105305: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105307: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105280: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105306: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105261: ok (2256 chars)
+  10.1016/j.compedu.2025.105277: ok (2072 chars)
+  10.1016/j.compedu.2025.105294: ok (2198 chars)
+  10.1016/j.compedu.2025.105293: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105309: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105281: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105279: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105274: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105266: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105278: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105242: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105251: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105263: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105259: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105241: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105231: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105252: ok (2313 chars)
+  10.1016/j.compedu.2024.105222: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105248: ok (1883 chars)
+  10.1016/j.compedu.2024.105214: ok (3056 chars)
+  10.1016/j.compedu.2025.105243: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105228: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105211: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105210: ok (2132 chars)
+  10.1016/j.compedu.2025.105250: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105227: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105213: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105247: ok (1727 chars)
+  10.1016/j.compedu.2024.105209: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105233: ok (2177 chars)
+  10.1016/j.compedu.2024.105224: ok (2324 chars)
+  10.1016/j.compedu.2024.105230: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105246: ok (2011 chars)
+  10.1016/j.compedu.2024.105215: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105226: ok (2071 chars)
+  10.1016/j.compedu.2024.105212: no abstract on OpenAlex
+  10.1016/j.compedu.2025.105249: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105207: no abstract on OpenAlex
+  10.1016/j.compedu.2024.105208: ok (2300 chars)
+  10.1016/j.iheduc.2025.101057: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101056: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101052: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101058: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101055: ok (2289 chars)
+  10.1016/j.iheduc.2025.101054: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101044: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101059: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101053: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101043: ok (2133 chars)
+  10.1016/j.iheduc.2025.101023: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101039: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101034: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101020: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101032: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101042: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101037: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101033: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101035: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101036: ok (2230 chars)
+  10.1016/j.iheduc.2025.101038: ok (2284 chars)
+  10.1016/j.iheduc.2025.101022: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101041: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101021: ok (1592 chars)
+  10.1016/j.iheduc.2025.101019: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101012: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101015: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101018: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101017: ok (2517 chars)
+  10.1016/j.iheduc.2025.101014: ok (1652 chars)
+  10.1016/j.iheduc.2025.101002: ok (2154 chars)
+  10.1016/j.iheduc.2025.101016: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.100992: ok (1919 chars)
+  10.1016/j.iheduc.2024.100978: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101000: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.100994: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101001: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.100999: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.101003: ok (2178 chars)
+  10.1016/j.iheduc.2025.100993: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100979: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100976: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.100995: ok (1314 chars)
+  10.1016/j.iheduc.2024.100988: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.100996: no abstract on OpenAlex
+  10.1016/j.iheduc.2025.100997: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100990: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100991: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100989: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100987: ok (1436 chars)
+  10.1016/j.iheduc.2024.100975: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100974: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100977: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100973: no abstract on OpenAlex
+  10.1016/j.iheduc.2024.100963: no abstract on OpenAlex
+  10.1016/j.caeai.2026.100562: no abstract on OpenAlex
+  10.1016/j.caeai.2026.100543: no abstract on OpenAlex
+  10.1016/j.caeai.2026.100547: no abstract on OpenAlex
+  10.1016/j.caeai.2025.100451: ok (1666 chars)
+  10.1016/j.caeai.2025.100441: ok (1873 chars)
+  10.1016/j.caeai.2025.100450: ok (1557 chars)
+  10.1016/j.caeai.2025.100524: ok (2309 chars)
+  10.1016/j.caeai.2025.100459: ok (2195 chars)
+  10.1016/j.caeai.2025.100501: ok (1849 chars)
+  10.1016/j.caeai.2025.100469: ok (4001 chars)
+  10.1016/j.caeai.2025.100468: ok (3104 chars)
+  10.1016/j.caeai.2025.100448: ok (2097 chars)
+  10.1016/j.caeai.2025.100488: ok (1814 chars)
+  10.1016/j.caeai.2025.100434: ok (983 chars)
+  10.1016/j.caeai.2025.100486: ok (1162 chars)
+  10.1016/j.caeai.2025.100473: ok (1475 chars)
+  10.1016/j.caeai.2025.100520: ok (1232 chars)
+  10.1016/j.caeai.2025.100517: ok (1425 chars)
+  10.1016/j.caeai.2025.100502: ok (2091 chars)
+  10.1016/j.caeai.2025.100503: ok (2225 chars)
+  10.1016/j.caeai.2025.100438: ok (1804 chars)
+  10.1016/j.caeai.2025.100475: ok (1807 chars)
+  10.1016/j.caeai.2025.100491: ok (2286 chars)
+  10.1016/j.caeai.2025.100515: ok (1629 chars)
+  10.1016/j.caeai.2025.100498: ok (1995 chars)
+  10.1016/j.caeai.2025.100431: ok (2039 chars)
+  10.1016/j.caeai.2025.100489: ok (2038 chars)
+  10.1016/j.caeai.2025.100465: ok (1969 chars)
+  10.1016/j.caeai.2025.100512: ok (2065 chars)
+  10.1016/j.caeai.2025.100443: ok (1877 chars)
+  10.1016/j.caeai.2025.100505: ok (2184 chars)
+  10.1016/j.caeai.2025.100513: ok (1615 chars)
+  10.1016/j.caeai.2025.100452: ok (1764 chars)
+  10.1016/j.caeai.2025.100477: ok (1993 chars)
+  10.1016/j.caeai.2025.100463: ok (2028 chars)
+  10.1016/j.caeai.2025.100478: ok (1143 chars)
+  10.1016/j.caeai.2025.100487: ok (1791 chars)
+  10.1016/j.caeai.2025.100454: ok (1406 chars)
+  10.1016/j.caeai.2025.100455: ok (1266 chars)
+  10.1016/j.caeai.2025.100437: ok (2262 chars)
+  10.1016/j.caeai.2025.100471: ok (2184 chars)
+  10.1016/j.caeai.2024.100345: no abstract on OpenAlex
+  10.1016/j.caeai.2025.100461: ok (1641 chars)
+  10.1016/j.caeai.2025.100466: ok (1178 chars)
+  10.1016/j.caeai.2025.100447: ok (2134 chars)
+  10.1016/j.caeai.2025.100483: ok (1509 chars)
+  10.1016/j.caeai.2025.100462: ok (2028 chars)
+  10.1016/j.caeai.2025.100439: ok (2136 chars)
+  10.1016/j.caeai.2025.100444: ok (2085 chars)
+  10.1016/j.caeai.2025.100497: ok (2260 chars)
+  10.1016/j.caeai.2025.100457: ok (2495 chars)
+  10.1016/j.caeai.2025.100506: ok (1920 chars)
+  10.1016/j.caeai.2025.100494: ok (1259 chars)
+  10.1016/j.caeai.2025.100435: ok (1880 chars)
+  10.1016/j.caeai.2025.100476: ok (2084 chars)
+  10.1016/j.caeai.2025.100484: ok (1084 chars)
+  10.1016/j.caeai.2025.100467: ok (1778 chars)
+  10.1016/j.caeai.2025.100495: ok (2162 chars)
+  10.1016/j.caeai.2025.100442: ok (1411 chars)
+  10.1016/j.caeai.2025.100516: ok (892 chars)
+  10.1016/j.caeai.2025.100500: ok (1382 chars)
+  10.1016/j.caeai.2025.100518: ok (1675 chars)
+  10.1016/j.caeai.2025.100522: ok (1783 chars)
+  10.1016/j.caeai.2025.100496: ok (2263 chars)
+  10.1016/j.caeai.2025.100482: ok (2381 chars)
+  10.1016/j.caeai.2025.100470: ok (2303 chars)
+  10.1016/j.caeai.2025.100445: ok (1803 chars)
+  10.1016/j.caeai.2025.100429: ok (915 chars)
+  10.1016/j.caeai.2025.100446: ok (1842 chars)
+  10.1016/j.caeai.2024.100351: ok (534 chars)
+  10.1016/j.caeai.2025.100411: ok (2173 chars)
+  10.1016/j.caeai.2025.100366: ok (1688 chars)
+  10.1016/j.caeai.2025.100369: ok (1145 chars)
+  10.1016/j.caeai.2024.100349: ok (2062 chars)
+  10.1016/j.caeai.2024.100336: ok (1691 chars)
+  10.1016/j.caeai.2025.100404: ok (1845 chars)
+  10.1016/j.caeai.2025.100371: ok (1378 chars)
+  10.1016/j.caeai.2025.100400: ok (1355 chars)
+  10.1016/j.caeai.2025.100368: ok (2155 chars)
+  10.1016/j.caeai.2025.100364: ok (1790 chars)
+  10.1016/j.caeai.2024.100357: ok (1800 chars)
+  10.1016/j.caeai.2025.100379: ok (1051 chars)
+  10.1016/j.caeai.2025.100365: ok (1807 chars)
+  10.1016/j.caeai.2024.100360: ok (1549 chars)
+  10.1016/j.caeai.2025.100391: ok (1984 chars)
+  10.1016/j.caeai.2025.100392: ok (1595 chars)
+  10.1016/j.caeai.2025.100374: ok (2161 chars)
+  10.1016/j.caeai.2025.100412: ok (1682 chars)
+  10.1016/j.caeai.2025.100426: ok (3640 chars)
+  10.1016/j.caeai.2025.100378: ok (961 chars)
+  10.1016/j.caeai.2025.100394: ok (1853 chars)
+  10.1016/j.caeai.2025.100393: ok (1506 chars)
+  10.1016/j.caeai.2024.100359: ok (1868 chars)
+  10.1016/j.caeai.2025.100373: ok (1494 chars)
+  10.1016/j.caeai.2025.100389: ok (2096 chars)
+  10.1016/j.caeai.2025.100382: ok (1909 chars)
+  10.1016/j.caeai.2025.100413: ok (1749 chars)
+  10.1016/j.caeai.2025.100418: ok (1978 chars)
+  10.1016/j.caeai.2025.100388: ok (1706 chars)
+  10.1016/j.caeai.2025.100362: ok (1828 chars)
+  10.1016/j.caeai.2024.100350: ok (2008 chars)
+  10.1016/j.caeai.2024.100338: ok (2737 chars)
+  10.1016/j.caeai.2025.100421: ok (1998 chars)
+  10.1016/j.caeai.2025.100384: ok (1835 chars)
+  10.1016/j.caeai.2025.100361: ok (1433 chars)
+  10.1016/j.caeai.2025.100395: ok (1570 chars)
+  10.1016/j.caeai.2025.100408: ok (1830 chars)
+  10.1016/j.caeai.2025.100407: ok (2153 chars)
+  10.1016/j.caeai.2025.100403: ok (1916 chars)
+  10.1016/j.caeai.2025.100425: ok (1111 chars)
+  10.1016/j.caeai.2025.100367: ok (1136 chars)
+  10.1016/j.caeai.2024.100348: ok (1576 chars)
+  10.1016/j.caeai.2025.100410: ok (1830 chars)
+  10.1016/j.caeai.2025.100432: ok (2580 chars)
+  10.1016/j.caeai.2025.100422: ok (1300 chars)
+  10.1016/j.caeai.2024.100346: ok (1417 chars)
+  10.1016/j.caeai.2025.100381: ok (1417 chars)
+  10.1016/j.caeai.2024.100341: ok (1310 chars)
+  10.1016/j.caeai.2025.100402: ok (2159 chars)
+  10.1016/j.caeai.2025.100405: ok (1458 chars)
+  10.1016/j.caeai.2025.100430: ok (3512 chars)
+  10.1016/j.caeai.2024.100352: ok (2392 chars)
+  10.1016/j.caeai.2024.100340: ok (1809 chars)
+  10.1016/j.caeai.2025.100387: ok (1745 chars)
+  10.1016/j.caeai.2025.100383: ok (1147 chars)
+  10.1016/j.caeai.2025.100390: ok (2067 chars)
+  10.1016/j.caeai.2025.100415: ok (2234 chars)
+  10.1016/j.caeai.2025.100420: ok (2034 chars)
+  10.1016/j.caeai.2025.100380: ok (1933 chars)
+  10.1016/j.caeai.2025.100397: ok (1780 chars)
+  10.1016/j.caeai.2025.100363: ok (1387 chars)
+  10.1016/j.caeai.2024.100354: ok (1820 chars)
+  10.1016/j.caeai.2025.100385: ok (2162 chars)
+  10.1016/j.caeai.2025.100376: ok (1256 chars)
+  10.1016/j.caeai.2024.100355: ok (1802 chars)
+  10.1016/j.caeai.2025.100399: ok (1575 chars)
+  10.1016/j.caeai.2025.100416: ok (1511 chars)
+  10.1016/j.caeai.2025.100417: ok (2342 chars)
+  10.1016/j.caeai.2024.100358: ok (1597 chars)

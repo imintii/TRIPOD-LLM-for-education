@@ -1,0 +1,5 @@
+input: 150
+include: 61
+exclude: 12
+uncertain: 77
+include rate: 40.7%
